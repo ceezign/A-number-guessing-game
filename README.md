@@ -1,1 +1,1 @@
-# A-number-guessing-game
+# A number guessing game using PHP
